@@ -1,0 +1,1 @@
+This project preprocesses the Iris dataset and trains a Linear Regression model using Scikit-learn.
